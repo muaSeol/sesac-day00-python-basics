@@ -1,0 +1,9 @@
+[project]
+name = "sesac-day00-python-basics"
+version = "0.1.0"
+description = "파이썬 기초 교안 노트북"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "ipykernel>=6.29",
+    "rich>=13.9",
+]
